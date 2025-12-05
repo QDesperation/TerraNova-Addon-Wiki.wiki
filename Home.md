@@ -1,4 +1,3 @@
-
 **Welcome to the official wikipedia site of the Minecraft add-on TerraNova!**
 
 “Terra is a sprawling world of magic and mystery, home to fantastical races, magical beasts, and diverse landscapes that invite endless exploration and discovery!”
@@ -12,6 +11,13 @@
 
 
 [![YouTube Channel](https://lh3.googleusercontent.com/sitesv/AAzXCkdNVsdKCc-D-oPt7AEFXpZ3VqM8lZpg0rwEdkTeTYWSeaXH32a1V76sJC6AJW_lJtDqxCjQARdPxSxcsEDtKCXSddaXoTgN_bjEMajOxNuLYrwJAqnJNzh_5VPSKJSzbdfNLVCPQG3xGZja1uvqwlqbq7cWi_D0srD3lFj-J-vFdi79ZtKZG_1wJM0=w1280)](https://youtube.com/@kyuudesperation)
+
+## Contents
+
+[![Mobs](https://minecraft.wiki/images/thumb/Slime_JE3_BE2.png/240px-Slime_JE3_BE2.png?5b6a7)](https://github.com/QDesperation/Minecraft-TerraNova-Add-on/wiki/Mobs)
+[![Blocks](https://minecraft.wiki/images/thumb/Bricks_JE5_BE3.png/240px-Bricks_JE5_BE3.png?54bd8)](https://github.com/QDesperation/Minecraft-TerraNova-Add-on/wiki/Blocks)
+[![Items](https://minecraft.wiki/images/Diamond_Pickaxe_JE3_BE3.png?7409d)](https://github.com/QDesperation/Minecraft-TerraNova-Add-on/wiki/Items)
+
 
 
 Testing site and hoping video is possible in this.
