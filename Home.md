@@ -7,4 +7,6 @@
 
 ## News
 
+<img src="https://youtu.be/NOET31wqGkg?si=VJ5DfdngXMhoGJOS">
+
 Testing site and hoping video is possible in this.
