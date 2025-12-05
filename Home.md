@@ -7,6 +7,7 @@
 
 ## News
 
-<img src="https://youtu.be/NOET31wqGkg?si=VJ5DfdngXMhoGJOS">
+<img src="">
+<a href="https://youtu.be/NOET31wqGkg?si=VJ5DfdngXMhoGJOS">Trailer Link</a>
 
 Testing site and hoping video is possible in this.
